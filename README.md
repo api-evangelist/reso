@@ -1,4 +1,4 @@
-# RESO (Real Estate Standards Organization) (reso)
+# RESO (Real Estate Standards Organization)
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,96 +66,114 @@
 
 RESO, the Real Estate Standards Organization, is the United States industry body that writes and certifies the machine-readable contract for residential real estate data. It publishes the RESO Data Dictionary (the field, enumeration and lookup vocabulary) and the RESO Web API (an OData 4.0/4.01 profile, Web API Core 2.0.0 ratified Jan 2021 and 2.1.0 ratified Dec 2023), plus the RESO Common Format, EntityEvent replication, Push Replication with Webhooks, Validation Expressions and the URN-based Universal Parcel Identifier (UPI). NAR Policy Statement 7.90 requires MLSs owned and operated by associations of REALTORS to implement the Data Dictionary and the Web API and to adopt new releases within one year of ratification, which makes this the only mandated machine-readable API contract in the API Evangelist sector study that is imposed by an industry body rather than a regulator. RESO itself operates no production API and holds no listing data: it certifies other people's servers. Its specifications, reference OData EDMX metadata and Data Dictionary JSON are freely and anonymously downloadable from transport.reso.org and the RESOStandards GitHub organization (a EULA click-through wraps the reso.org copies), and the certification directory at reso.org/certificates and certification.reso.org is public without login. Reachability is the separate fact: a RESO-certified endpoint is run by a local MLS, and credentials for it are issued only after a data licence with that MLS is signed, so certification here means conformance, never public access.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/reso/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/reso/refs/heads/main/apis.yml)
+**Areas:** Real Estate · United States · RESO · MLS · Property Listings · Data Standards · OData · Industry Body · IDX · PropTech
 
-## Tags
+## RESO (Real Estate Standards Organization) on APIs.io
 
-- Real Estate
-- United States
-- RESO
-- MLS
-- Property Listings
-- Data Standards
-- OData
-- Industry Body
-- IDX
-- PropTech
+Everything profiled for RESO (Real Estate Standards Organization) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/reso/](https://apis.io/providers/reso/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (2)
 
-- **Created:** 2026-07-26
-- **Modified:** 2026-07-26
+- [RESO Web API](https://apis.io/apis/reso/reso-web-api/) — The RESO Web API is the ratified transport standard for real estate data, defined as a profile of OData 4.0/4.01 (Web API Core 2.0.0 and 2.1.0). Servers…
+- [RESO Cloud MCP Server](https://apis.io/apis/reso/reso-cloud-mcp/) — The RESO Cloud MCP Server is the one production API endpoint RESO itself operates. It speaks the Model Context Protocol over Streamable HTTP at…
 
-## APIs
+### Published properties
 
-### RESO Web API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-The RESO Web API is the ratified transport standard for real estate data, defined as a profile of OData 4.0/4.01 (Web API Core 2.0.0 and 2.1.0). Servers MUST expose an OData XML metadata document at `/$metadata` relative to their service root, MUST return JSON for data requests, MUST use TLS 1.2 or above, and MUST authenticate with OAuth2 Bearer tokens or the Client Credentials grant (RCP-026). RESO publishes the specification, the reference Data Dictionary EDMX metadata and the RESO Commander testing tool, but RESO operates **no endpoint of its own** and no base URL is documented here for that reason — every conformant server is run by an individual MLS or data provider. Access is not self-serve: RESO states that "access to data from the Web API is gained through local MLSs" and that "RESO does not provide MLS real estate data. RESO creates data standards." The `api.reso.org` host that appears in the specification text is an illustrative example only and does not resolve.
+#### AsyncAPI (1)
 
-- **Human URL:** [https://www.reso.org/reso-web-api/](https://www.reso.org/reso-web-api/)
-- **Base URL:** none — RESO operates no endpoint
+Event-driven and webhook contracts.
 
-#### Tags
+- [Reso Webhooks](https://apis.io/asyncapis/reso/reso-webhooks/)
 
-- Web API
-- OData
-- MLS
-- Transport
-- Certification
+#### MCP servers (1)
 
-#### Properties
+Model Context Protocol servers that expose the API to agents.
 
-- [Specification — RESO Web API Core (RCP-37)](https://github.com/RESOStandards/transport/blob/main/proposals/web-api-core.md)
-- [Documentation](https://www.reso.org/reso-web-api/)
-- [Documentation — transport.reso.org](https://transport.reso.org/)
-- [Metadata — Data Dictionary 2.1 EDMX (enumerations)](openapi/reso-dd-2.1-enum.xml)
-- [Metadata — Data Dictionary 2.1 EDMX (Lookup Resource)](openapi/reso-dd-2.1-lookup-resource.xml)
-- [Metadata — Data Dictionary 2.0 EDMX (enumerations)](openapi/reso-dd-2.0-enum.xml)
-- [Metadata — Data Dictionary 2.0 EDMX (Lookup Resource)](openapi/reso-dd-2.0-lookup-resource.xml)
-- [Metadata — Data Dictionary 1.7 EDMX (enumerations)](openapi/reso-dd-1.7-enum.xml)
-- [Metadata — Data Dictionary 1.7 EDMX (Lookup Resource)](openapi/reso-dd-1.7-lookup-resource.xml)
-- [Data Model — Data Dictionary 2.1 (JSON)](openapi/reso-dd-2.1.json)
-- [Data Model — Data Dictionary 2.0 (JSON)](openapi/reso-dd-2.0.json)
-- [Data Model — Data Dictionary 1.7 (JSON)](openapi/reso-dd-1.7.json)
-- [Webhooks — Push Replication with EntityEvent and Webhooks (RCP-28)](https://github.com/RESOStandards/transport/blob/main/proposals/webhooks-push.md)
-- [Specification — EntityEvent Resource and Replication (RCP-27)](https://github.com/RESOStandards/transport/blob/main/proposals/entity-events.md)
-- [Specification — RESO Data Dictionary (RCP-36)](https://github.com/RESOStandards/transport/blob/main/proposals/data-dictionary.md)
-- [Tooling — RESO Commander](https://github.com/RESOStandards/web-api-commander)
-- [Reference Implementation — RESO Web API reference server](https://github.com/RESOStandards/reso-web-api-reference-server)
-- [Certification — public directory of certified organizations](https://www.reso.org/certificates/)
+- [RESO MCP server manifest (hosted cloud server + local stdio server)](https://apis.io/servers/reso/reso-mcp-server-manifest-hosted-cloud-server-local-stdio-server/)
 
-## Common Properties
+#### Collections (2)
+
+Postman and Open Collection request collections.
+
+- [API Collection](https://apis.io/collections/reso/open-reso-dd-1/)
+- [API Collection](https://apis.io/collections/reso/open-reso-dd-2/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Reso Authentication](https://apis.io/security/reso/reso-authentication/)
+- [Reso Domain Security](https://apis.io/security/reso/reso-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.reso.org/)
-- [About](https://www.reso.org/about-reso/)
-- [Documentation — transport.reso.org](https://transport.reso.org/)
-- [Specification directory](https://www.reso.org/specs/)
-- [Specification — RESO Common Format (RCP-25)](https://github.com/RESOStandards/transport/blob/main/proposals/reso-common-format.md)
-- [Specification — Web API Validation Expressions (RCP-19)](https://github.com/RESOStandards/transport/blob/main/proposals/validation-expressions.md)
-- [Data Dictionary](https://www.reso.org/data-dictionary/)
-- [Data Dictionary Wiki](https://dd.reso.org/)
-- [Universal Parcel Identifier (UPI) 2.0](https://www.reso.org/universal-parcel-identifier/)
-- [UPI Builder](https://upi.reso.org/builder/)
-- [Certification](https://www.reso.org/certification/)
-- [RESO Analytics certification portal](https://certification.reso.org/)
-- [Certification fee schedule](https://www.reso.org/certification-fee-schedule/)
-- [Membership](https://www.reso.org/membership/)
-- [EULA](https://www.reso.org/eula/)
-- [GitHub Organization](https://github.com/RESOStandards)
+- [Documentation](https://transport.reso.org/)
+- [Getting started](https://www.reso.org/developer-resources/)
+- [API reference](https://dd.reso.org/)
+- [Pricing](https://www.reso.org/certification-fee-schedule/)
+- [Sign up](https://www.reso.org/join/)
+- [Support](https://www.reso.org/support/)
+- [Changelog](https://tools.reso.org/releases/)
 - [Blog](https://www.reso.org/blog/)
-- [Blog RSS](https://www.reso.org/feed/)
-- [NAR Policy Statement 7.90](https://www.nar.realtor/handbook-on-multiple-listing-policy/operational-issues-section-12-real-estate-transaction-standards-rets-policy-statement-790)
+- [Terms of service](https://www.reso.org/eula/)
+- [GitHub](https://github.com/RESOStandards)
 
-## Access Posture
+## API Evangelist rating
 
-| Question | Answer |
-| --- | --- |
-| RESO certified? | No — RESO is the certifying body, not a certified party |
-| Access gate | Membership required (to certify); the specifications themselves are free and anonymous |
-| Self-serve developer portal | No — `developer.reso.org`, `developers.reso.org`, `api.reso.org` and `docs.reso.org` all fail DNS |
-| Open data | No — open specifications, zero open data |
-| Auth model | Standard mandates OAuth2 Bearer token or Client Credentials over TLS 1.2+; credentials are issued by each MLS, never by RESO |
-| Machine-readable contract | OData CSDL/EDMX `$metadata`, not OpenAPI — nine artifacts harvested into `openapi/` |
-| To call real listing data | Join or contract with a specific local MLS and sign its data use and licensing policy (IDX, VOW, broker sponsorship, or a reseller such as Bridge, Trestle, MLS Grid or Spark) |
+**Kin Score 47.1** — developing · rubric 0.25.0 · scored 2026-10-23
 
-Full evidence, probe results and HTTP statuses are recorded in [review.yml](review.yml).
+| Facet | Score |
+|---|---|
+| Discoverability | 60.0 |
+| Contract quality | 44.2 |
+| Contract governance | 18.2 |
+| Operational transparency | 31.6 |
+| Developer ergonomics | 80.4 |
+| Access clarity | 34.2 |
+
+**Agent readiness 32.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | yes |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+
+**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/reso/](https://apis.io/providers/reso/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RESO (Real Estate Standards Organization): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/reso/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
