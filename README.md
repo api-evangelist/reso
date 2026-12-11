@@ -104,8 +104,21 @@ Postman and Open Collection request collections.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Reso Authentication](https://apis.io/security/reso/reso-authentication/)
-- [Reso Domain Security](https://apis.io/security/reso/reso-domain-security/)
+- [RESO (Real Estate Standards Organization) Authentication](https://apis.io/security/reso/reso-authentication/)
+- [RESO (Real Estate Standards Organization) Domain Security](https://apis.io/security/reso/reso-domain-security/)
+
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [RESO (Real Estate Standards Organization) Plans Pricing](https://apis.io/plans/reso/reso-plans-pricing/)
+- [RESO (Real Estate Standards Organization) Price Estimates](https://apis.io/plans/reso/reso-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [RESO (Real Estate Standards Organization) Finops](https://apis.io/finops/reso/reso-finops/)
 
 ## Where to find this API
 
@@ -125,18 +138,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.0 |
 | Contract quality | 44.2 |
 | Contract governance | 18.2 |
-| Operational transparency | 31.6 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 80.4 |
-| Access clarity | 34.2 |
+| Access clarity | 68.1 |
 
-**Agent readiness 32.2** — agent-ready
+**Agent readiness 31.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -149,7 +162,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -161,8 +174,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/reso/](https://apis.io/providers/reso/).
 
