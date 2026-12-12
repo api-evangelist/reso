@@ -72,10 +72,17 @@ RESO, the Real Estate Standards Organization, is the United States industry body
 
 Everything profiled for RESO (Real Estate Standards Organization) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/reso/](https://apis.io/providers/reso/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (9)
 
 - [RESO Web API](https://apis.io/apis/reso/reso-web-api/) — The RESO Web API is the ratified transport standard for real estate data, defined as a profile of OData 4.0/4.01 (Web API Core 2.0.0 and 2.1.0). Servers…
 - [RESO Cloud MCP Server](https://apis.io/apis/reso/reso-cloud-mcp/) — The RESO Cloud MCP Server is the one production API endpoint RESO itself operates. It speaks the Model Context Protocol over Streamable HTTP at…
+- [RESO (Real Estate Standards Organization) Entityevent API](https://apis.io/apis/reso/reso-entityevent-api/) — The Entityevent API from RESO (Real Estate Standards Organization), for entityevent.
+- [RESO (Real Estate Standards Organization) Lookup API](https://apis.io/apis/reso/reso-lookup-api/) — The Lookup API from RESO (Real Estate Standards Organization), for lookup.
+- [RESO (Real Estate Standards Organization) Member API](https://apis.io/apis/reso/reso-member-api/) — The Member API from RESO (Real Estate Standards Organization), for member.
+- [RESO (Real Estate Standards Organization) Property API](https://apis.io/apis/reso/reso-property-api/) — The Property API from RESO (Real Estate Standards Organization), for property.
+- [RESO (Real Estate Standards Organization) Resourcenotfound API](https://apis.io/apis/reso/reso-resourcenotfound-api/) — The Resourcenotfound API from RESO (Real Estate Standards Organization), for resourcenotfound.
+- [RESO (Real Estate Standards Organization) Rules API](https://apis.io/apis/reso/reso-rules-api/) — The Rules API from RESO (Real Estate Standards Organization), for rules.
+- [RESO (Real Estate Standards Organization) Webhooks API](https://apis.io/apis/reso/reso-webhooks-api/) — The Webhooks API from RESO (Real Estate Standards Organization), for webhooks.
 
 ### Published properties
 
@@ -93,6 +100,23 @@ Model Context Protocol servers that expose the API to agents.
 
 - [RESO MCP server manifest (hosted cloud server + local stdio server)](https://apis.io/servers/reso/reso-mcp-server-manifest-hosted-cloud-server-local-stdio-server/)
 
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetEntityeventResponse](https://apis.io/schemas/reso/reso-get-entityevent-response/)
+- [GetRulesResponse](https://apis.io/schemas/reso/reso-get-rules-response/)
+- [PatchPropertyResponse](https://apis.io/schemas/reso/reso-patch-property-response/)
+- [PostPropertyRequest](https://apis.io/schemas/reso/reso-post-property-request/)
+- [PostPropertyResponse](https://apis.io/schemas/reso/reso-post-property-response/)
+- [PostWebhooksRequest](https://apis.io/schemas/reso/reso-post-webhooks-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Reso Context](https://apis.io/jsonld/reso/reso-context/)
+
 #### Collections (2)
 
 Postman and Open Collection request collections.
@@ -100,12 +124,24 @@ Postman and Open Collection request collections.
 - [API Collection](https://apis.io/collections/reso/open-reso-dd-1/)
 - [API Collection](https://apis.io/collections/reso/open-reso-dd-2/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RESO (Real Estate Standards Organization) API Rules](https://apis.io/rules/reso/reso-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [RESO (Real Estate Standards Organization) Authentication](https://apis.io/security/reso/reso-authentication/)
 - [RESO (Real Estate Standards Organization) Domain Security](https://apis.io/security/reso/reso-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [RESO (Real Estate Standards Organization) Scopes](https://apis.io/scopes/reso/reso-scopes/)
 
 #### Plans and pricing (2)
 
